@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Accidental nested empty Git directory from the extracted package.
+3d_model_annotator_v0.3.0/
+
+# Runtime project data can be large; keep user annotation projects outside the source repo.
+examples/test1/
+*.log
